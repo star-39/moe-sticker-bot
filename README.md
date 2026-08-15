@@ -26,6 +26,7 @@ Telegram用萌萌貼圖BOT。
   * Export Telegram stickers to WhatsApp (requires [Msb App](https://github.com/star-39/msb_app), supports iPhone and Android).
   * Manage your sticker set interactively through WebApp: add/move/remove/edit sticker and emoji.
   * Provides a CLI app [msbimport](https://github.com/star-39/moe-sticker-bot/tree/master/pkg/msbimport) for downloading LINE/Kakaotalk stickers.
+  * A separate Python CLI, [`sticker-export`](python/README.md), converts LINE/Kakao packs to local Telegram sticker files or exports a whole pack as transparent-background GIFs.
 
   * 輕鬆匯入LINE/kakao貼圖包到Telegram, 可以統一或分開指定emoji.
   * 輕鬆使用自己任意格式的圖片和影片來創建自己的貼圖包或表情貼.

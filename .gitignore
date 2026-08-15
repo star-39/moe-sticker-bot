@@ -7,3 +7,8 @@ __debug*
 .DS_Store
 deploy.yaml
 tmp/
+
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
